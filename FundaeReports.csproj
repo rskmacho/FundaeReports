@@ -1,0 +1,39 @@
+﻿<Project Sdk="Microsoft.NET.Sdk.WindowsDesktop">
+
+	<PropertyGroup>
+
+		<OutputType>WinExe</OutputType>
+
+		<TargetFramework>net8.0-windows</TargetFramework>
+
+		<UseWindowsForms>true</UseWindowsForms>
+
+		<ImplicitUsings>enable</ImplicitUsings>
+
+		<Nullable>enable</Nullable>
+
+		<RuntimeIdentifier>win-x64</RuntimeIdentifier>
+
+		<SelfContained>true</SelfContained>
+
+		<PublishSingleFile>true</PublishSingleFile>
+
+		<PublishReadyToRun>true</PublishReadyToRun>
+
+		<IncludeNativeLibrariesForSelfExtract>true</IncludeNativeLibrariesForSelfExtract>
+
+	</PropertyGroup>
+
+	<ItemGroup>
+		<PackageReference Include="ClosedXML" Version="0.105.0" />
+		<PackageReference Include="itext7" Version="8.0.0" />
+		<PackageReference Include="itext7.bouncy-castle-adapter" Version="8.0.0" />
+	</ItemGroup>
+
+	<ItemGroup>
+	  <None Update="template.xlsx">
+	    <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+	  </None>
+	</ItemGroup>
+
+</Project>

@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.37301.10 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "FundaeReports", "FundaeReports.csproj", "{33841764-E6C9-4B6F-B934-2A70ABBA8581}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{33841764-E6C9-4B6F-B934-2A70ABBA8581}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{33841764-E6C9-4B6F-B934-2A70ABBA8581}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{33841764-E6C9-4B6F-B934-2A70ABBA8581}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{33841764-E6C9-4B6F-B934-2A70ABBA8581}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {F4AA633A-621D-4772-9E8E-C8B020C73B6D}
+	EndGlobalSection
+EndGlobal
